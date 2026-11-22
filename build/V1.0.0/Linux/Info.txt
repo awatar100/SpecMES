@@ -1,0 +1,2 @@
+#setup.ini location from installer 
+/opt/mes/specapp
