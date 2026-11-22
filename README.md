@@ -1,6 +1,7 @@
 # SpecMES
 
 SpecMES is a small Manufacturing Execution System for serialized production. It records the full history of every unit (traceability): who performed each process step, when, at which station, with which tool and with what result. It runs entirely on a local PostgreSQL server – no cloud services are involved.
+PL YouTube vid link https://www.youtube.com/watch?v=R1Np4jCAxy8
 
 The project background is described in [Manifest.md](Manifest.md).
 
